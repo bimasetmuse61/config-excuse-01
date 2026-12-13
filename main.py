@@ -24,6 +24,8 @@ def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(EXCUSE + "\n")
+    # Echo it too, so a local run shows exactly what was entered.
+    print(EXCUSE)
 
 
 if __name__ == "__main__":
